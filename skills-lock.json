@@ -7,6 +7,13 @@
       "skillPath": "skills/cloud/gemini-api/SKILL.md",
       "computedHash": "56789692d566b9fc75b6e8dd09ece8e53f03a74299cd25d6d264ecd5830b0ef3",
       "commit": "8123e483e83712ec98ba27c9fb1a3e38aa9f6a1c"
+    },
+    "next-dev-loop": {
+      "source": "vercel/next.js",
+      "commit": "26b9cd4a2ad7d4385f0851ef117940c185220b72",
+      "sourceType": "github",
+      "skillPath": "skills/next-dev-loop/SKILL.md",
+      "computedHash": "b017504d5638aed70c9f9be8d2d5719de929144217beccef6a436a1a4df6f604"
     }
   }
 }
