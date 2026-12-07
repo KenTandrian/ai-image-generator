@@ -1949,10 +1949,10 @@ long@^5.0.0, long@^5.3.2:
   resolved "https://registry.yarnpkg.com/long/-/long-5.3.2.tgz#1d84463095999262d7d7b7f8bfd4a8cc55167f83"
   integrity sha512-mNAgZ1GmyNhD7AuqnTG3/VQ26o760+ZYBPKjPvugO8+nLbYfX6TVpJPseBvopbdY+qpZ/lKUnmEc1LeZYS3QAA==
 
-lucide-react@1.82.0:
-  version "1.82.0"
-  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.82.0.tgz#705568c43c793de5a39ceee4024a7f7d2398f9b5"
-  integrity sha512-6jSApJxVZnyOGO5q7ygxiaVmzt87OtkfzpU5aD14ph32W78hBtmwEkVj2ehGyhfEynSM6TEEnFhPq24QhSOz6g==
+lucide-react@1.87.0:
+  version "1.87.0"
+  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.87.0.tgz#7315e6d2d761b18e12ed9185430f33fcf12bb9ed"
+  integrity sha512-SknCZh7z3kMrElgPqccejETuS8GQwm69UoISu9XyeyXZIXdVUmrBukvbfAsy81JwrrojoiyZmnYRo/uzABIpFw==
 
 magic-string@^1.1.0, magic-string@^1.4.5:
   version "1.4.5"
