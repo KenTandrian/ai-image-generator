@@ -1463,15 +1463,15 @@
     postcss "^8.5.25"
     tailwindcss "4.3.5"
 
-"@trpc/client@11.37.1":
-  version "11.37.1"
-  resolved "https://registry.yarnpkg.com/@trpc/client/-/client-11.37.1.tgz#07bfda300d92194d5f99a464c62173c793f92793"
-  integrity sha512-MyyC+9agQtrqXXEMKf4mOwsamzWCFZ3drKYbscJi6isNY/swFxlerHO4kkIHPBmT0woj8FbSxxdAO2IdqOngdg==
+"@trpc/client@11.37.2":
+  version "11.37.2"
+  resolved "https://registry.yarnpkg.com/@trpc/client/-/client-11.37.2.tgz#020d42f082590e26e70e8fef09feeadb50d606a2"
+  integrity sha512-OjypqhC9UFWAKAkZ0uLHNlnNti7bsClL0rJJb6YAz6igwLY1hWFhCxA81Cf/YIpLjy7L1MlpuwtW164UDxhrnA==
 
-"@trpc/server@11.37.1":
-  version "11.37.1"
-  resolved "https://registry.yarnpkg.com/@trpc/server/-/server-11.37.1.tgz#3147854fceec5a47a871059357be7a3d306f164a"
-  integrity sha512-NbGpwdEl3DXhtZU51Eeliot6DgpGesuB5ZS62Hb0Jh99pUeFCL7hph1CBEtfl0gTjlCAIyX3Gz7zg+31/0oPwA==
+"@trpc/server@11.37.2":
+  version "11.37.2"
+  resolved "https://registry.yarnpkg.com/@trpc/server/-/server-11.37.2.tgz#14497837add95bf82ea2ea93e45f6ee94f8de725"
+  integrity sha512-JiDQhI5lFWBf2x0uBEVFrKCLaaBGMSCBgM92SCOWH11SHcfw57Uh8GUpV9veYQ7r7y17lrIxOachtxE3kPZt5A==
 
 "@tybys/wasm-util@^0.10.3":
   version "0.10.5"
